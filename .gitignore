@@ -1,0 +1,8 @@
+# LOCAL STATE FILES
+*.tfstate
+*.tfstate.backup
+*.terraform/
+*.terraform.lock.hcl
+
+# SECRETS FILES
+*.tfvars
